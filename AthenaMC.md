@@ -1,1 +1,5 @@
-AthenaMC is a code that ...
+AthenaMC is a code developed by S.W. Davis that uses a Monte Carlo approach to radiative transfer. Photons are placed within the Athena++ simulation domain and then stochastically evolve, experiencing emission, absorption, and scatterings throughout their travel. Finally, information is collected about the photons that manage to escape the simulation domain, and with this information we can then produce images and spectra.
+
+My research involves partially combining AthenaMC and blacklight in order to allow for more accurate modeling of emissions from BH systems, and so bap is helping span the gap in comparing these two codes.
+
+Within blacklightAthenaProcessing there is a submodule called montecarlo which helps transform the list format of photon information into txt files as well as MCSpec's that we can then read into bap. Most of this submodule was developed by S.W. Davis and small changes were made to fit it with bap.
