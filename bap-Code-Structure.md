@@ -1,4 +1,4 @@
-bap the primary python module within fluxKit. 
+blacklightAthenaProcessing (bap) the primary python module within fluxKit. 
 
 It contains 3 primary classes of Objects
 - Geodesics: data from binary geodesics output produced by blacklight
